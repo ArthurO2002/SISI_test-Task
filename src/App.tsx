@@ -1,5 +1,5 @@
+import UploadFilesModal from './components/UploadFilesModal';
+
 export default function App() {
-  return (
-    <div>TODO</div>
-  )
+  return <UploadFilesModal />;
 }

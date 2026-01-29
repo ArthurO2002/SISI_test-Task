@@ -1,0 +1,83 @@
+@import "./theme.css";
+@import 'tailwindcss';
+
+@theme {
+    /* --- Neutral Tones --- */
+    --color-neutral-100: var(--colors-tones-neutral-n-100);
+    --color-neutral-99: var(--colors-tones-neutral-n-99);
+    --color-neutral-97: var(--colors-tones-neutral-n-97);
+    --color-neutral-95: var(--colors-tones-neutral-n-95);
+    --color-neutral-93: var(--colors-tones-neutral-n-93);
+    --color-neutral-90: var(--colors-tones-neutral-n-90);
+    --color-neutral-80: var(--colors-tones-neutral-n-80);
+    --color-neutral-70: var(--colors-tones-neutral-n-70);
+    --color-neutral-60: var(--colors-tones-neutral-n-60);
+    --color-neutral-50: var(--colors-tones-neutral-n-50);
+    --color-neutral-40: var(--colors-tones-neutral-n-40);
+    --color-neutral-30: var(--colors-tones-neutral-n-30);
+    --color-neutral-20: var(--colors-tones-neutral-n-20);
+    --color-neutral-10: var(--colors-tones-neutral-n-10);
+    --color-neutral-0: var(--colors-tones-neutral-n-0);
+
+    /* --- Primary Tones --- */
+    --color-primary-100: var(--colors-tones-primary-p-100);
+    --color-primary-99: var(--colors-tones-primary-p-99);
+    --color-primary-95: var(--colors-tones-primary-p-95);
+    --color-primary-90: var(--colors-tones-primary-p-90);
+    --color-primary-80: var(--colors-tones-primary-p-80);
+    --color-primary-70: var(--colors-tones-primary-p-70);
+    --color-primary-60: var(--colors-tones-primary-p-60);
+    --color-primary-50: var(--colors-tones-primary-p-50);
+    --color-primary-40: var(--colors-tones-primary-p-40);
+    --color-primary-30: var(--colors-tones-primary-p-30);
+    --color-primary-20: var(--colors-tones-primary-p-20);
+    --color-primary-10: var(--colors-tones-primary-p-10);
+    --color-primary-0: var(--colors-tones-primary-p-0);
+
+    /* --- Secondary (Blue) --- */
+    --color-secondary-100: var(--colors-tones-secondary-s-100);
+    --color-secondary-99: var(--colors-tones-secondary-s-99);
+    --color-secondary-95: var(--colors-tones-secondary-s-95);
+    --color-secondary-90: var(--colors-tones-secondary-s-90);
+    --color-secondary-50: var(--colors-tones-secondary-s-50);
+    --color-secondary-10: var(--colors-tones-secondary-s-10);
+
+    /* --- Tertiary (Yellow) --- */
+    --color-tertiary-100: var(--colors-tones-tertiary-t-100);
+    --color-tertiary-50: var(--colors-tones-tertiary-t-50);
+    --color-tertiary-10: var(--colors-tones-tertiary-t-10);
+
+    /* --- Semantic Mappings --- */
+    --color-success: var(--success-color);
+    --color-warning: var(--warning-color);
+    --color-danger: var(--danger-color);
+
+    --color-brand-primary: var(--brand-colors--primary);
+    --color-brand-secondary: var(--brand-colors--secondary);
+
+    --color-red-100: var(--colors-tones-red-r-100);
+    --color-red-99: var(--colors-tones-red-r-99);
+    --color-red-95: var(--colors-tones-red-r-95);
+    --color-red-90: var(--colors-tones-red-r-90);
+    --color-red-80: var(--colors-tones-red-r-80);
+    --color-red-70: var(--colors-tones-red-r-70);
+    --color-red-60: var(--colors-tones-red-r-60);
+    --color-red-50: var(--colors-tones-red-r-50);
+    --color-red-40: var(--colors-tones-red-r-40);
+    --color-red-30: var(--colors-tones-red-r-30);
+    --color-red-20: var(--colors-tones-red-r-20);
+    --color-red-10: var(--colors-tones-red-r-10);
+    --color-red-0: var(--colors-tones-red-r-0);
+
+    /* --- Spacing & Radius --- */
+    --spacing-xs: var(--padding--x-small);
+    --spacing-sm: var(--padding--small);
+    --spacing-md: var(--padding--medium);
+    --spacing-lg: var(--padding--large);
+    --spacing-xl: var(--padding--x-large);
+
+    --radius-sm: var(--border-radius--small);
+    --radius-md: var(--border-radius--medium);
+    --radius-lg: var(--border-radius--large);
+    --radius-pill: var(--border-radius--pill);
+}
